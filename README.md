@@ -11,7 +11,8 @@
 
 <p align="center">
   <a href="https://github.com/gonzaroman/magic-middle-click/releases/latest/download/MagicMiddleClick.dmg"><strong>⬇ Download Magic Middle Click for macOS</strong></a>
-  &nbsp;·&nbsp; Free &nbsp;·&nbsp; macOS 13 or later &nbsp;·&nbsp; Apple Silicon and Intel
+  &nbsp;·&nbsp; Free &nbsp;·&nbsp; macOS 13 or later &nbsp;·&nbsp; Apple Silicon and Intel<br>
+  <a href="https://gonzaroman.github.io/magic-middle-click/">Website</a> &nbsp;·&nbsp; Guides: <a href="https://gonzaroman.github.io/magic-middle-click/how-to-middle-click-magic-mouse.html">middle click with a Magic Mouse</a>, <a href="https://gonzaroman.github.io/magic-middle-click/turn-off-mouse-acceleration-mac.html">turn off mouse acceleration</a>, <a href="https://gonzaroman.github.io/magic-middle-click/reverse-scroll-mouse-only-mac.html">reverse scrolling only for the mouse</a>
 </p>
 
 <p align="center">
@@ -102,7 +103,7 @@ No. Pointer speed and acceleration only affect mice, and scroll speed and direct
 To change a click into a different button and to adjust scrolling, an app has to intercept mouse events, and macOS requires the Accessibility permission for that.
 
 **Is it free? Is there a Mac App Store version?**
-It's free and open source under the [MIT license](LICENSE). It can't be on the Mac App Store because it uses a private Apple framework to read the fingers and needs the Accessibility permission, which App Store apps can't use. Similar tools like BetterTouchTool and Mac Mouse Fix are distributed outside the store for the same reason.
+It's free and open source under the [MIT license](LICENSE). It can't be on the Mac App Store because it uses a private Apple framework to read the fingers and needs the Accessibility permission, which App Store apps can't use.
 
 **How do I uninstall it?**
 Turn off *Open at Login*, quit Magic Middle Click from its menu and drag it to the Trash. Your macOS mouse settings come back as soon as it quits. You can also remove it from System Settings → Privacy & Security → Accessibility.
@@ -113,7 +114,7 @@ No accounts, no analytics, no tracking. The only network request is a daily chec
 
 ## How it works
 
-- Finger positions come from Apple's private `MultitouchSupport` framework, the same source used by tools like BetterTouchTool and MiddleClick.
+- Finger positions come from Apple's private `MultitouchSupport` framework.
 - A `CGEventTap` rewrites left/right clicks into the button of the zone under your finger. It also scales or reverses scroll events that start with a finger on the Magic Mouse.
 - Pointer speed and acceleration use the macOS HID event system (`HIDMouseAcceleration`), so they apply to mice and not to the trackpad. Turning acceleration off is left to macOS, because it only accepts that setting from the system.
 
