@@ -33,7 +33,7 @@ nav .n{display:flex;align-items:center;gap:10px;font-weight:700;margin-right:aut
 .b.f{background:var(--btn);color:var(--btnink)}.b.f:hover{filter:brightness(1.12)}.b.o{color:var(--ink);border-color:var(--line)}.b.o:hover{border-color:var(--link)}
 .acts{display:flex;flex-wrap:wrap;gap:12px}.fine{font-size:15px;color:var(--soft);margin-top:16px}
 section{padding:clamp(52px,8vw,100px) 0}.alt{background:var(--alt)}.big{max-width:19em}.big+p{color:var(--soft);font-size:1.15rem;max-width:38em;margin-top:20px}
-.row{display:grid;grid-template-columns:5fr 7fr;gap:clamp(28px,5vw,72px);align-items:center;padding:clamp(28px,4vw,52px) 0}.row p{color:var(--soft);margin-top:14px}
+.row{display:grid;grid-template-columns:5fr 7fr;gap:clamp(28px,5vw,72px);align-items:center;padding:clamp(28px,4vw,52px) 0}.row>div{min-width:0}.row p{color:var(--soft);margin-top:14px}
 .row.r{grid-template-columns:7fr 5fr}.row.r>div:first-child{order:2}.row h2{font-size:clamp(1.5rem,2.7vw,2.05rem)}
 .pic img{border-radius:var(--ir);margin-inline:auto}.pic.sh img{box-shadow:0 0 0 1px var(--line),0 18px 50px rgba(0,0,0,.18)}.pic.duo{display:flex;gap:18px;justify-content:center}.pic.duo img{width:min(46%,250px);margin:0}
 .pic:not(.duo) img.p{max-width:min(100%,300px)}
@@ -48,6 +48,9 @@ article h2{font-size:clamp(1.35rem,2.6vw,1.7rem);margin-top:48px}article p,artic
 article h3{margin-top:34px;font-size:1.2rem}
 article img{margin:28px auto 0;border-radius:var(--ir);box-shadow:0 0 0 1px var(--line),0 14px 40px rgba(0,0,0,.16)}article img.p{max-width:270px}
 .get{background:var(--alt);border-radius:16px;padding:clamp(24px,4vw,36px)}.get h2{font-size:1.45rem}.get>p{color:var(--soft);margin:10px 0 20px}.get .fine{margin:14px 0 0}.more{padding:40px 0 64px}.more h2{font-size:1.25rem}.more ul{padding-left:1.2em}.more li{margin-top:8px}
+.quick{display:flex;align-items:center;gap:16px;margin-top:28px;padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:var(--alt)}article .quick p{margin:0;flex:1;font-size:16px;line-height:1.45}article .quick img{margin:0;box-shadow:none;border-radius:10px;flex:none}.quick .b{padding:10px 18px;font-size:16px;white-space:nowrap}
+.vid{display:block;position:relative;margin-top:36px;border-radius:16px;overflow:hidden;aspect-ratio:16/9;background:#000}.vid img,.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}.vid svg{position:absolute;inset:0;margin:auto;width:clamp(64px,9vw,104px);transition:transform .2s}.vid:hover svg{transform:scale(1.07)}
+@media(max-width:560px){.quick{flex-wrap:wrap}.quick .b{width:100%;text-align:center}}
 @media(max-width:760px){.row,.row.r,.tiles,.steps,dl{grid-template-columns:1fr}.row.r>div:first-child{order:0}.fam{columns:1}nav{gap:16px}.b{padding:12px 18px}}
 .hero header{display:grid;grid-template-columns:7fr 4fr;gap:clamp(32px,6vw,90px);align-items:center;padding:clamp(24px,4vw,56px) 0 clamp(48px,7vw,88px)}
 .mouse{width:min(100%,290px);margin-inline:auto}.mouse .m{display:flex;aspect-ratio:1/1.76;border-radius:46%/27%;overflow:hidden;box-shadow:0 0 0 1px var(--line),0 30px 60px -18px rgba(0,0,0,.35)}
@@ -61,6 +64,7 @@ article img{margin:28px auto 0;border-radius:var(--ir);box-shadow:0 0 0 1px var(
 <div class="w"><nav><a class="n" href="./"><img src="icon.png" width="34" height="34" alt="">Magic Middle Click</a><a href="https://github.com/gonzaroman/magic-middle-click">GitHub</a><a href="./#install">Install</a></nav></div>
 <main><article><h1>How to reverse scrolling only for the mouse on a Mac</h1>
 <p class="lead">You want the mouse to scroll like a classic wheel and the trackpad like a phone. macOS shows the option in both places, but it's one setting: change it for the mouse and the trackpad changes too.</p>
+<div class="quick"><img src="icon.png" width="48" height="48" alt=""><p><b>Magic Middle Click</b> adds a middle click to the Magic Mouse and a faster pointer to your Mac. Free.</p><a class="b f" href="https://github.com/gonzaroman/magic-middle-click/releases/latest/download/MagicMiddleClick.dmg">Download for Mac</a></div>
 <h2>Check it for yourself</h2>
 <p>Turn off <b>Natural scrolling</b> in <b>System Settings → Mouse</b>, then look in <b>System Settings → Trackpad</b>. It's off there as well.</p>
 <h2>Separate them on a Magic Mouse</h2>
@@ -74,7 +78,7 @@ article img{margin:28px auto 0;border-radius:var(--ir);box-shadow:0 0 0 1px var(
 <p>The mouse goes back to the macOS setting. Turn on <b>Open at Login</b> so it's always ready.</p>
 </article>
 <div class="end"><aside class="get"><h2>Give your Magic Mouse a middle button</h2><p>Magic Middle Click is free and open source.</p><div class="acts"><a class="b f" href="https://github.com/gonzaroman/magic-middle-click/releases/latest/download/MagicMiddleClick.dmg">Download for Mac</a><a class="b o" href="./">See how it works</a></div><p class="fine">Free and open source. macOS 13 or later, Apple silicon and Intel. In 10 languages.</p></aside>
-<div class="more"><h2>More guides</h2><ul><li><a href="how-to-middle-click-magic-mouse.html">How to middle click with a Magic Mouse</a></li><li><a href="turn-off-mouse-acceleration-mac.html">How to turn off mouse acceleration on a Mac</a></li></ul></div></div></main>
+<div class="more"><h2>More guides</h2><ul><li><a href="how-to-middle-click-magic-mouse.html">How to middle click with a Magic Mouse</a></li><li><a href="turn-off-mouse-acceleration-mac.html">How to turn off mouse acceleration on a Mac</a></li><li><a href="blender-magic-mouse-middle-button.html">How to use Blender with a Magic Mouse</a></li><li><a href="mouse-button-3-on-mac.html">What is mouse button 3 on a Mac?</a></li><li><a href="mouse-too-slow-mac-faster-than-maximum.html">Mouse too slow on a Mac, even at the maximum</a></li></ul></div></div></main>
 <footer><div class="w"><p class="l"><a href="https://github.com/gonzaroman/magic-middle-click">GitHub</a><a href="https://github.com/gonzaroman/magic-middle-click/issues">Report a problem</a><a href="https://github.com/gonzaroman/magic-middle-click/blob/main/LICENSE">MIT license</a></p>
 <p>More free, open source apps by the same author:</p><ul class="fam"><li><a href="https://gonzaroman.github.io/ConnectAndroidMac/">CableToMac</a>: Connect an Android phone to a Mac</li><li><a href="https://gonzaroman.github.io/RainDesktop/">RainDesktop</a>: Rain behind your Mac&#x27;s windows</li><li><a href="https://gonzaroman.github.io/acornix/">Acornix</a>: AI app builder and shortcuts for Android</li><li><a href="https://gonzaroman.github.io/superinstall/">SuperInstall</a>: Install any app package on Linux</li><li><a href="https://gonzaroman.github.io/IHMT-MEMORY/">IHMT Memory</a>: Long-term memory for AI coding agents</li></ul><p>Magic Middle Click is an independent project, not affiliated with or endorsed by Apple. Magic Mouse, Mac and macOS are trademarks of Apple Inc.</p></div></footer>
 </body>
